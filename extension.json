@@ -1,0 +1,18 @@
+{
+  "schema": "worldloom.extension/1",
+  "id": "construction",
+  "title": "建造空间",
+  "version": "1.0.0",
+  "requires": [],
+  "runtime": {
+    "provides": {
+      "package": ["construction.v1"],
+      "play": ["construction.v1"]
+    }
+  },
+  "studio": {
+    "provides": {
+      "studio": ["construction.v1"]
+    }
+  }
+}
